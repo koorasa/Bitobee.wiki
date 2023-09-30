@@ -1,1 +1,1 @@
-talk only flu,typhoid fever
+talk only flu,typhoid fever or zero covid and patient disease
