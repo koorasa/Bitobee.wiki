@@ -1,0 +1,1 @@
+talk only flu,typhoid fever
